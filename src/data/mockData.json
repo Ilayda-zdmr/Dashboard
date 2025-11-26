@@ -1,0 +1,43 @@
+{
+  "student": {
+    "name": "Ilayda Özdemir",
+    "semester": 5,
+    "studyProgram": "Wirtschaftsinformatik (B.Sc.)"
+  },
+  "semesters": [
+    { "semester": 1, "totalCP": 30 },
+    { "semester": 2, "totalCP": 32 },
+    { "semester": 3, "totalCP": 30 },
+    { "semester": 4, "totalCP": 31 },
+    { "semester": 5, "totalCP": 30 },
+    { "semester": 6, "totalCP": 28 },
+    { "semester": 7, "totalCP": 29 }
+  ],
+  "modules": [
+    { "module": "Data Science", "semester": 5, "ects": 6, "grade": null },
+    { "module": "Produktion & Logistik", "semester": 5, "ects": 5, "grade": null },
+    { "module": "Recht", "semester": 5, "ects": 3, "grade": null },
+    { "module": "Praxisseminar", "semester": 5, "ects": 2, "grade": null }
+  ],
+  "weeklyStudyHours": [
+    { "day": "Mo", "hours": 3 },
+    { "day": "Di", "hours": 4 },
+    { "day": "Mi", "hours": 2 },
+    { "day": "Do", "hours": 3 },
+    { "day": "Fr", "hours": 1 }
+  ],
+  "skills": [
+    { "skill": "Python", "level": 85 },
+    { "skill": "JavaScript", "level": 90 },
+    { "skill": "SQL", "level": 70 },
+    { "skill": "Projektmanagement", "level": 75 },
+    { "skill": "UI/UX", "level": 60 }
+  ],
+  "workloadBubble": [
+    { "x": 1, "y": 30, "r": 8, "label": "Sem1" },
+    { "x": 2, "y": 32, "r": 9, "label": "Sem2" },
+    { "x": 3, "y": 30, "r": 8, "label": "Sem3" },
+    { "x": 4, "y": 31, "r": 9, "label": "Sem4" },
+    { "x": 5, "y": 30, "r": 10, "label": "Sem5" }
+  ]
+}
